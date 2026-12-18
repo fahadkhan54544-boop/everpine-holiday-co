@@ -300,6 +300,104 @@ label.fl{display:block;font-weight:800;font-size:.85rem;margin-bottom:.35rem}
   .reveal{opacity:1;transform:none}
 }
 </style>
+<style id="phone-preview-fix">
+/* Phone preview: full pictures, side padding, no overlap or overflow. Desktop unchanged. */
+@media (max-width:767px){
+html,body{overflow-x:hidden!important;max-width:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{padding-bottom:112px}
+.wrap{width:calc(100% - 40px)!important;max-width:100%}
+img,canvas,video,svg{max-width:100%}
+img{object-fit:contain!important}
+.announce{padding-left:20px;padding-right:20px;line-height:1.55}
+.nav-in{gap:.7rem;padding-top:.7rem;padding-bottom:.7rem}
+.brand{min-width:0;font-size:1.05rem}
+.brand-mark{width:36px;height:36px;flex:none}
+.cart-btn{flex:none;padding:.55rem .8rem;white-space:nowrap}
+.hero-in{grid-template-columns:minmax(0,1fr)!important;gap:1.75rem;padding-top:2rem;padding-bottom:2.5rem}
+.hero-in>*{min-width:0}
+.hero h1{font-size:clamp(2.3rem,10.5vw,3.1rem)!important;line-height:1.08;overflow-wrap:break-word}
+.hero .script{font-size:clamp(1.7rem,8vw,2.2rem)}
+.hero p.lead{font-size:1rem;max-width:100%}
+.hero-ctas{display:flex;flex-direction:column;gap:.75rem;width:100%}
+.hero-ctas .btn{width:100%;justify-content:center;text-align:center;white-space:normal}
+.countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;width:100%}
+.cd-box{min-width:0;padding:.55rem .2rem}
+.cd-box b{font-size:1.2rem}
+.cd-box span{font-size:.62rem}
+.hero-trust{gap:.7rem 1rem}
+.hero-stage{min-height:470px;width:100%;overflow:hidden}
+#tree3d{width:100%;height:100%}
+.drag-hint{top:12px;left:12px;right:12px;text-align:center;white-space:normal}
+.stage-card{left:12px;right:12px;bottom:122px;max-width:none;width:auto;padding:.7rem}
+.stage-card img{display:block!important;width:64px;height:auto!important;max-height:64px;object-fit:contain!important;flex:none}
+.stage-card .t,.stage-card .p{min-width:0;overflow-wrap:anywhere}
+.stage-controls{left:12px;right:12px;bottom:12px;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:.5rem}
+.theme-row{flex-wrap:wrap;justify-content:center}
+section{padding-top:3rem;padding-bottom:3rem}
+.sec-head{gap:.7rem}
+.sec-head h2{font-size:clamp(1.8rem,8vw,2.3rem)!important;line-height:1.12;overflow-wrap:break-word}
+.sec-head p{max-width:100%}
+.cat-grid{grid-template-columns:minmax(0,1fr)!important;gap:1rem}
+.cat-card{min-height:0!important;display:flex;flex-direction:column}
+.cat-card img{position:relative!important;inset:auto!important;width:100%;height:auto!important;max-height:none;object-fit:contain!important;background:#e9e2d4}
+.cat-card::after{display:none!important}
+.cat-label{position:relative!important;left:auto;right:auto;bottom:auto;margin-top:auto;padding:1rem 1.1rem;background:var(--pine2)}
+.toolbar{gap:.7rem}
+.search,.search-box{flex:1 1 100%;min-width:0}
+.search input,.search-box input{width:100%!important;font-size:16px}
+.sort{flex:1 1 100%;min-width:0}
+.sort select{width:100%;font-size:16px}
+.filters{flex-wrap:wrap;overflow:visible;padding-bottom:0}
+.chip{max-width:100%;white-space:normal;text-align:center}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.9rem}
+.card{min-width:0;max-width:100%}
+.card-img{aspect-ratio:auto!important}
+.card-img img{width:100%;height:auto!important;max-height:none;object-fit:contain!important;background:#e9e2d4}
+.card-body{padding:.9rem}
+.card-body h3{font-size:.95rem;line-height:1.35;overflow-wrap:anywhere}
+.price-row{flex-wrap:wrap;gap:.35rem}
+.add-btn{width:100%;justify-content:center;white-space:normal;text-align:center}
+.perks,.feat-grid,.rev-grid,.testi-grid,.faq-grid,.foot-grid{grid-template-columns:minmax(0,1fr)!important;gap:1rem}
+.bundle{display:flex;flex-direction:column}
+.bundle img.bg{position:relative!important;inset:auto!important;width:100%;height:auto!important;object-fit:contain!important}
+.bundle::after{display:none!important}
+.bundle-in{padding:1.4rem;background:var(--pine2)}
+.bundle h2{font-size:clamp(1.7rem,8vw,2.2rem)!important;overflow-wrap:break-word}
+.bundle .btn{width:100%;justify-content:center;white-space:normal;text-align:center}
+.news-form,.newsletter form{flex-direction:column;gap:.7rem}
+.news-form input,.news-form .btn,.newsletter input,.newsletter .btn{width:100%;max-width:100%}
+.news-form input,.newsletter input{font-size:16px}
+footer .wrap>*{min-width:0}
+footer a{overflow-wrap:anywhere}
+.drawer{width:calc(100vw - 24px)!important;max-width:420px}
+.drawer-body,.drawer-foot{padding-left:1rem;padding-right:1rem}
+.line{gap:.7rem}
+.line img{width:64px;height:auto!important;max-height:64px;object-fit:contain!important;flex:none}
+.line .mid{min-width:0}
+.modal{padding:12px}
+.modal-card{width:100%;max-width:100%;max-height:calc(100dvh - 24px);overflow:auto}
+.qv{grid-template-columns:minmax(0,1fr)!important}
+.qv-img{min-height:0!important}
+.qv-img img{width:100%;height:auto!important;object-fit:contain!important}
+.qv-body{padding:1.2rem}
+.qv-body .btn{width:100%;justify-content:center;white-space:normal;text-align:center}
+input,select,textarea{max-width:100%}
+.btn{max-width:100%}
+#velora-demo-label{left:12px!important;right:12px!important;bottom:12px!important;max-width:calc(100vw - 24px)!important;white-space:normal!important;text-align:center;line-height:1.35}
+.toast,.toast.show{left:16px;right:16px;max-width:calc(100vw - 32px);white-space:normal;text-align:center;transform:none!important}
+}
+@media (max-width:430px){
+.grid{grid-template-columns:minmax(0,1fr)!important}
+}
+@media (max-width:380px){
+.wrap{width:calc(100% - 32px)!important}
+.announce{padding-left:16px;padding-right:16px}
+.brand{font-size:.98rem}
+.cart-btn{padding:.5rem .65rem}
+.hero-stage{min-height:450px}
+}
+</style>
 </head>
 <body>
 <a id="velora-demo-label" href="https://velorawebstores.com/" target="_blank" rel="noopener" aria-label="Velora demo preview - visit Velora Web Store" style="position:fixed;left:12px;bottom:12px;z-index:99999;background:#1c1917;color:#fff;padding:8px 12px;border-radius:999px;font:600 12px/1.3 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 18px rgba(0,0,0,.28);max-width:min(92vw,430px)">Velora demo preview - Get a website like this at <u>velorawebstores.com</u></a>
